@@ -3,7 +3,7 @@ The Genesis Block contains one Transaction from 0x to the desired starting Addre
 ```json
 {
  "hash": "",
- "sender": "",
+ "sender": "0x",
  "receiver": "",
  "amount": ""
 }
